@@ -6,7 +6,7 @@ Mit diesem Windows-Programm lassen sich Rückmeldungen zu den öffentlichen Mods
 
 ## Erster Start unter Windows
 
-1. Installiere die reguläre Desktop-Version von Python ab 3.10 mit Tk. Falls der Prototyp auf diesem PC läuft, kannst du dieselbe Installation verwenden. [Python für Windows](https://www.python.org/downloads/windows/)
+1. Installiere die reguläre Desktop-Version von Python ab 3.10 mit Tk.  [Python für Windows](https://www.python.org/downloads/windows/)
 2. Klicke mit der rechten Maustaste auf die ZIP-Datei, wähle **Alle extrahieren** und starte **START.bat** im entpackten Ordner per Doppelklick. Zusätzliche Python-Pakete, das Spiel und ein Mod-Loader sind nicht erforderlich.
 3. Wähle oben **Deutsch**, aktiviere **Offline-Demo**, wähle ein Spiel und klicke auf **① Mods laden → ② Kommentare suchen**. Für echte Kommentare deaktiviere die Demo und gib deinen eigenen API Path, deinen API Key und den Anzeigenamen des Mod-Autors ein.
 
