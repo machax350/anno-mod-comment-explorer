@@ -6,7 +6,7 @@
 
 ## 初めて使うとき
 
-1. Tk付きの通常版Python 3.10以上をインストールします。試作版が動いたPCなら同じPythonを使えます。[Windows用Python](https://www.python.org/downloads/windows/)
+1. Tk付きの通常版Python 3.10以上をインストールします。[Windows用Python](https://www.python.org/downloads/windows/)
 2. ZIPを右クリックして「すべて展開」を選び、展開先の **START.bat** をダブルクリックします。追加パッケージ、ゲーム本体、MODローダーは不要です。
 3. **「デモ（通信なし）」→ ゲームを選択 →「① MOD一覧を取得」→「② コメントを検索」** の順に押します。本番検索ではデモを解除し、自分のAPI PathとAPI Key、調べたいMODの制作者名を入力します。
 
