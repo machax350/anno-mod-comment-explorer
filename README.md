@@ -6,7 +6,7 @@ Find feedback on one creator’s public mods for **Anno 1800** or **Anno 117: Pa
 
 ## First run on Windows
 
-1. Install the regular desktop version of Python 3.10 or newer with Tk.  [Python for Windows](https://www.python.org/downloads/windows/)
+1. Install the regular desktop version of Python 3.10.  [Python for Windows](https://www.python.org/downloads/windows/)
 2. Right-click the ZIP, choose **Extract All**, open the extracted folder and double-click **START.bat**. No pip packages, game installation or mod loader required.
 3. Set **Language → English**, enable **Offline demo**, choose a game, then select **① Load mods → ② Find comments**. To search live, turn off the demo and enter your own API Path, API Key and the creator’s display name.
 
